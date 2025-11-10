@@ -1,0 +1,59 @@
+/* Design system: variáveis e tokens */
+/* Paleta com 8 cores mínimas + neutras */
+:root{
+  /* cores primárias / secundárias */
+  --color-primary: #6a3ef3;
+  --color-primary-2: #b570ff;
+  --color-secondary: #ff6a3e;
+  --color-secondary-2: #ffd29f;
+
+  /* neutras */
+  --color-bg: #0b0b12;
+  --color-surface: #0f1724;
+  --color-muted: #9aa4b2;
+  --color-text: #e6eef8;
+
+  /* semantic */
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+
+  /* type scale (5 sizes) */
+  --font-xs: 0.75rem;   /* 12px */
+  --font-sm: 0.875rem;  /* 14px */
+  --font-base: 1rem;    /* 16px */
+  --font-lg: 1.25rem;   /* 20px */
+  --font-xl: 1.5rem;    /* 24px */
+
+  /* spacing system (modular) */
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+  --space-4: 32px;
+  --space-5: 48px;
+  --space-6: 64px;
+
+  /* layout */
+  --container-max: 1100px;
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(2,6,23,0.6);
+
+  /* grid */
+  --grid-columns: 12;
+  --gutter: var(--space-2);
+
+  /* breakpoints (5) */
+  --bp-xs: 360px;
+  --bp-sm: 576px;
+  --bp-md: 768px;
+  --bp-lg: 992px;
+  --bp-xl: 1200px;
+}
+
+/* Utility variables for easy theming */
+[data-theme="light"]{
+  --color-bg: #f7f9fc;
+  --color-surface: #ffffff;
+  --color-text: #0b1220;
+  --color-muted: #58606b;
+}

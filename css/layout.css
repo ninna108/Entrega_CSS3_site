@@ -1,0 +1,37 @@
+/* Layout and grid specifics: custom 12-col system with media queries */
+.cards-grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:var(--space-4);
+  margin-top:var(--space-3);
+}
+
+/* project card specifics */
+.project-card .card-body{padding:var(--space-3)}
+.card-actions{display:flex; gap:var(--space-2); margin-top:var(--space-2)}
+.tags{display:flex; gap:8px; margin-top:var(--space-2)}
+
+/* badges */
+.badge{display:inline-block; padding:6px 8px; border-radius:999px; font-size:var(--font-sm); background:rgba(255,255,255,0.04); color:var(--color-text)}
+
+/* hero card */
+.hero-card{display:flex; gap:var(--space-3); align-items:center; padding:var(--space-3)}
+.hero-card img{max-width:160px; border-radius:8px}
+
+/* responsive grid using 12 cols via CSS variables for larger layouts (demo simplificado) */
+@media (min-width: calc(var(--bp-lg))) {
+  .container{padding:0 var(--space-4)}
+}
+
+/* navigation dropdown */
+.has-sub{position:relative}
+.submenu{
+  position:absolute; left:0; top:calc(100% + 8px); background:var(--color-surface); border-radius:10px; padding:8px; min-width:160px; display:none; box-shadow:var(--shadow)
+}
+.has-sub:focus-within .submenu,
+.has-sub:hover .submenu{display:block}
+.submenu li{padding:6px 10px; white-space:nowrap}
+.submenu a{display:block}
+
+/* utility: disabled focus */
+:focus{outline:3px solid rgba(165,62,243,0.18); outline-offset:2px}

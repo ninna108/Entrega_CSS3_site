@@ -1,0 +1,72 @@
+/* Base: tipografia, reset, container */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:linear-gradient(180deg,var(--color-bg), #071022);
+  color:var(--color-text);
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size:var(--font-base);
+  line-height:1.4;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  max-width:var(--container-max);
+  margin:0 auto;
+  padding:0 var(--space-2);
+}
+
+/* headings */
+h1{font-size:var(--font-xl); margin:0 0 var(--space-3)}
+h2{font-size:var(--font-lg); margin:var(--space-4) 0 var(--space-2)}
+h3{font-size:var(--font-base); margin:0 0 var(--space-2)}
+
+/* grid helper: 12-col */
+.grid {
+  display:grid;
+  grid-template-columns: repeat(var(--grid-columns), 1fr);
+  gap:var(--gutter);
+}
+.grid-2{display:grid; grid-template-columns:1fr 1fr; gap:var(--space-4); align-items:center}
+
+/* header */
+.site-header{background:linear-gradient(90deg, rgba(0,0,0,0.25), transparent); position:sticky; top:0; z-index:50; backdrop-filter: blur(6px)}
+.header-inner{display:flex; align-items:center; justify-content:space-between; padding:var(--space-2) 0}
+.brand{display:flex; align-items:center; gap:var(--space-2); text-decoration:none; color:var(--color-text)}
+.logo{width:44px; height:44px}
+
+/* nav */
+.main-nav{display:flex}
+.nav-list{list-style:none; display:flex; gap:var(--space-3); margin:0; padding:0; align-items:center}
+.nav-list a, .nav-list button{color:var(--color-text); text-decoration:none; background:none; border:none; font:inherit; cursor:pointer}
+
+/* hero */
+.hero{padding:var(--space-6) 0}
+.lead{color:var(--color-muted)}
+
+/* card base */
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.12)); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden}
+.card img{width:100%; display:block; object-fit:cover}
+
+/* buttons */
+.btn{display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:10px; cursor:pointer; border:1px solid transparent; background:transparent; color:var(--color-text); font-weight:600}
+.btn.small{padding:6px 10px; font-size:var(--font-sm)}
+.btn.primary{background:linear-gradient(90deg,var(--color-primary), var(--color-primary-2)); color:#011; border:none}
+.btn.ghost{background:transparent; border:1px solid rgba(255,255,255,0.06)}
+.btn.outline{background:transparent; border:1px solid rgba(255,255,255,0.12)}
+.btn.disabled, .btn[disabled]{opacity:0.5; cursor:not-allowed}
+
+/* form basics */
+.form{background:transparent; margin:0; padding:0}
+.form-row{display:flex; flex-direction:column; gap:8px; margin-bottom:var(--space-3)}
+.form-row label{font-size:var(--font-sm)}
+.form-row input, .form-row textarea{
+  padding:12px; border-radius:8px; border:1px solid rgba(255,255,255,0.06); background:rgba(255,255,255,0.02); color:var(--color-text)
+}
+.field-error{color:var(--warning); font-size:var(--font-sm); min-height:18px}
+
+/* footer */
+.site-footer{padding:var(--space-4) 0; border-top:1px solid rgba(255,255,255,0.03); margin-top:var(--space-6)}
+.footer-inner{display:flex; justify-content:space-between; align-items:center; gap:var(--space-2)}
+.tag{display:inline-block; padding:6px 10px; border-radius:999px; background:rgba(255,255,255,0.03); text-decoration:none; color:var(--color-text)}

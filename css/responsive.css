@@ -1,0 +1,22 @@
+/* Breakpoints: 5 well-defined points */
+@media (max-width: 1199px){ /* <1200 - xl */
+  :root{font-size:15px}
+}
+@media (max-width: 991px){ /* <992 - lg */
+  :root{font-size:14.5px}
+}
+@media (max-width: 767px){ /* <768 - md */
+  :root{font-size:14px}
+}
+@media (max-width: 575px){ /* <576 - sm */
+  :root{font-size:13.5px}
+}
+@media (max-width: 359px){ /* <360 - xs */
+  :root{font-size:13px}
+}
+
+/* small tweaks for mobile */
+@media (max-width: 576px){
+  .hero{padding:var(--space-4) 0}
+  .hero-card img{max-width:120px}
+}

@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Entrega II — Linguagem de Estilo</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <img src="images/logo.svg" alt="logo" class="logo"/>
+        <span class="brand-name">EcoTech Solutions</span>
+      </a>
+
+      <button id="nav-toggle" class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="#">Home</a></li>
+          <li class="has-sub">
+            <button class="sub-toggle">Projetos ▾</button>
+            <ul class="submenu">
+              <li><a href="#">Urbano</a></li>
+              <li><a href="#">Rural</a></li>
+              <li><a href="#">Sustentabilidade</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Sobre</a></li>
+          <li><a href="#">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container grid-2">
+        <div>
+          <h1>Construindo Interfaces Web Modernas com CSS3</h1>
+          <p class="lead">Entrega II — Estilização e Layouts. Sistema de design, responsividade, componentes e interação.</p>
+          <div class="cta-row">
+            <a class="btn primary" href="#projects">Ver projetos</a>
+            <button class="btn ghost" id="open-modal">Enviar contato</button>
+          </div>
+        </div>
+        <div class="hero-card card">
+          <img src="images/placeholder.svg" alt="exemplo" />
+          <div class="card-body">
+            <h3>Card de destaque</h3>
+            <p>Exemplo de card responsivo com grid e flexbox.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container projects">
+      <h2>Projetos</h2>
+      <div class="cards-grid">
+        <article class="card project-card">
+          <img src="images/placeholder.svg" alt="" />
+          <div class="card-body">
+            <h3>Projeto A</h3>
+            <p>Resumo do projeto A com foco em trânsito urbano.</p>
+            <div class="tags">
+              <span class="badge">Urbano</span>
+              <span class="badge">Planta</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn small">Detalhes</button>
+              <button class="btn outline small disabled" disabled>Acessar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img src="images/placeholder.svg" alt="" />
+          <div class="card-body">
+            <h3>Projeto B</h3>
+            <p>Resumo do projeto B com foco em energia renovável.</p>
+            <div class="tags">
+              <span class="badge">Rural</span>
+              <span class="badge">Energia</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn small">Detalhes</button>
+              <button class="btn outline small">Acessar</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img src="images/placeholder.svg" alt="" />
+          <div class="card-body">
+            <h3>Projeto C</h3>
+            <p>Resumo do projeto C com análise de consumo de água.</p>
+            <div class="tags">
+              <span class="badge">Sustentável</span>
+              <span class="badge">Água</span>
+            </div>
+            <div class="card-actions">
+              <button class="btn small">Detalhes</button>
+              <button class="btn outline small">Acessar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container contact">
+      <h2>Formulário</h2>
+      <form id="contact-form" class="form" novalidate>
+        <div class="form-row">
+          <label for="name">Nome</label>
+          <input id="name" name="name" required minlength="3" placeholder="Seu nome" />
+          <span class="field-error" aria-live="polite"></span>
+        </div>
+        <div class="form-row">
+          <label for="email">E‑mail</label>
+          <input id="email" name="email" type="email" required placeholder="seu@exemplo.com" />
+          <span class="field-error" aria-live="polite"></span>
+        </div>
+        <div class="form-row">
+          <label for="message">Mensagem</label>
+          <textarea id="message" name="message" rows="4" required minlength="10" placeholder="Escreva sua mensagem"></textarea>
+          <span class="field-error" aria-live="polite"></span>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Enviar</button>
+          <button type="reset" class="btn outline">Limpar</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 EcoTech Solutions — Projeto de Estudo. <a href="#">Repositório público</a></p>
+      <div class="footer-links">
+        <a href="#" class="tag">CSS3</a>
+        <a href="#" class="tag">Responsivo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-dialog" role="dialog" aria-modal="true">
+      <button class="modal-close" id="modal-close" aria-label="Fechar">✕</button>
+      <h3>Contato rápido</h3>
+      <p>Envie uma mensagem rápida para a equipe.</p>
+      <form id="modal-form" class="form" novalidate>
+        <div class="form-row">
+          <label for="mname">Nome</label>
+          <input id="mname" name="mname" required />
+        </div>
+        <div class="form-row">
+          <label for="memail">E-mail</label>
+          <input id="memail" name="memail" type="email" required />
+        </div>
+        <div class="form-actions">
+          <button class="btn primary" type="submit">Enviar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toasts -->
+  <div id="toasts" class="toasts" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
